@@ -1,0 +1,1352 @@
+[
+    {
+        "id": 1,
+        "name": "Челябинская обл.",
+        "type": "region",
+        "center": "[61.402554,55.159897]",
+        "size": 6.5,
+        "parentId": 0,
+        "parentType": "",
+        "reg_exp": "[\".*челябинск.*\"]"
+    },
+    {
+        "id": 2,
+        "name": "Свердловская обл.",
+        "type": "region",
+        "center": "[61.350287,58.332232]",
+        "size": 6,
+        "parentId": 0,
+        "parentType": "",
+        "reg_exp": "[\".*свердловск.*\",\".*екатеринбург.*\"]"
+    },
+    {
+        "id": 3,
+        "name": "Челябинск",
+        "type": "settlement",
+        "center": "[61.402554,55.159902]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)челябинск([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 4,
+        "name": "Челябинский городской округ",
+        "type": "settlement",
+        "center": "[61.402554,55.159902]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)челябинский\\sгородской([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 5,
+        "name": "Копейск",
+        "type": "settlement",
+        "center": "[61.611574,55.115697]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)копейск([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 6,
+        "name": "Копейский городской округ",
+        "type": "settlement",
+        "center": "[61.611574,55.115697]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)копейский([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 7,
+        "name": "Сосновский район",
+        "type": "settlement",
+        "center": "[61.198654,55.230995]",
+        "size": 9,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)сосновский\\sрайон([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 8,
+        "name": "Снежинск",
+        "type": "settlement",
+        "center": "[60.732707,56.087303]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)снежинск([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 9,
+        "name": "Карабаш",
+        "type": "settlement",
+        "center": "[60.203087,55.488371]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)карабаш([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 10,
+        "name": "Карабашский городской округ",
+        "type": "settlement",
+        "center": "[60.224916,55.537454]",
+        "size": 11,
+        "parentId": 1,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)карабашский\\sгородской\\sокруг([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 11,
+        "name": "Екатеринбург",
+        "type": "settlement",
+        "center": "[60.597474,56.838011]",
+        "size": 10,
+        "parentId": 2,
+        "parentType": "region",
+        "reg_exp": "[\"([\\s\\,\\.\\(\\)]+|^)екатеринбург([\\s\\,\\.\\(\\)]+|$)\"]"
+    },
+    {
+        "id": 12,
+        "name": "Ленинский",
+        "type": "district",
+        "center": "[61.483833,55.112072]",
+        "size": 12.54,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 13,
+        "name": "Советский",
+        "type": "district",
+        "center": "[61.376125,55.073803]",
+        "size": 11,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 14,
+        "name": "Центральный",
+        "type": "district",
+        "center": "[61.337084,55.154074]",
+        "size": 12,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 15,
+        "name": "Калининский",
+        "type": "district",
+        "center": "[61.44216,55.202019]",
+        "size": 12,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 16,
+        "name": "Тракторозаводский",
+        "type": "district",
+        "center": "[61.47573,55.171113]",
+        "size": 11,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 17,
+        "name": "Металлургический",
+        "type": "district",
+        "center": "[61.418714,55.259243]",
+        "size": 11,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 18,
+        "name": "Курчатовский",
+        "type": "district",
+        "center": "[61.32811,55.210074]",
+        "size": 11,
+        "parentId": 3,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 19,
+        "name": "посёлок Бабушкина",
+        "type": "mic_distr",
+        "center": "[61.343077,55.178435]",
+        "size": 14.07,
+        "parentId": 15,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 20,
+        "name": "посёлок Градский прииск",
+        "type": "mic_distr",
+        "center": "[61.273106,55.182192]",
+        "size": 14,
+        "parentId": 18,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 21,
+        "name": "Дмитрия Донского",
+        "type": "mic_distr",
+        "center": "[61.347146,55.09474]",
+        "size": 16.43,
+        "parentId": 13,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 22,
+        "name": "Каштак",
+        "type": "mic_distr",
+        "center": "[61.362929,55.303673]",
+        "size": 14.92,
+        "parentId": 17,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 23,
+        "name": "Мебельный",
+        "type": "mic_distr",
+        "center": "[61.373619,55.120321]",
+        "size": 14.54,
+        "parentId": 13,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 24,
+        "name": "Им. Маяковского",
+        "type": "mic_distr",
+        "center": "[61.362884,55.115877]",
+        "size": 15.56,
+        "parentId": 13,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 25,
+        "name": "Аргаяшский район",
+        "type": "settlement",
+        "center": "[60.7539907,55.42520125]",
+        "size": 9.5,
+        "parentId": 1,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 26,
+        "name": "пос. Миасский",
+        "type": "settlement",
+        "center": "[61.343031,55.235857]",
+        "size": 11,
+        "parentId": 18,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 27,
+        "name": "пос. Первоозёрный",
+        "type": "settlement",
+        "center": "[61.480527,55.193782]",
+        "size": 13,
+        "parentId": 15,
+        "parentType": "settlement",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 28,
+        "name": "пос. Першино",
+        "type": "settlement",
+        "center": "[\"61.397739\",\"55.234481\"]",
+        "size": 11,
+        "parentId": 17,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 29,
+        "name": "пос. Плановый",
+        "type": "settlement",
+        "center": "[\"61.473601\",\"55.182218\"]",
+        "size": 14,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 30,
+        "name": "ЖК Смолинский",
+        "type": "settlement",
+        "center": "[\"61.42794\",\"55.115244\"]",
+        "size": 17,
+        "parentId": 12,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 31,
+        "name": "пос. Сосновка",
+        "type": "settlement",
+        "center": "[\"61.265246\",\"55.071247\"]",
+        "size": 14,
+        "parentId": 3,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 32,
+        "name": "пос. Сухомесово",
+        "type": "settlement",
+        "center": "[61.481614,55.070303]",
+        "size": 14,
+        "parentId": 12,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 33,
+        "name": "пос. Фёдоровка",
+        "type": "settlement",
+        "center": "[61.337641,55.084461]",
+        "size": 15,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 34,
+        "name": "пос.Чурилово",
+        "type": "settlement",
+        "center": "[61.524087,55.171416]",
+        "size": 14,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 35,
+        "name": "пос. Шершни",
+        "type": "settlement",
+        "center": "[61.306281,55.152891]",
+        "size": 14,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 36,
+        "name": "пос.Локомотивный",
+        "type": "settlement",
+        "center": "[61.397379,55.118683]",
+        "size": 14,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 37,
+        "name": "село Большое Баландино",
+        "type": "settlement",
+        "center": "[61.4661,55.365499]",
+        "size": 14,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 38,
+        "name": "КП Шагол",
+        "type": "settlement",
+        "center": "[\"61.31477\",\"55.236206\"]",
+        "size": 14,
+        "parentId": 18,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 39,
+        "name": "Кременкуль",
+        "type": "settlement",
+        "center": "[61.14639115,55.1752172]",
+        "size": 13,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 40,
+        "name": "Долгодеревенское",
+        "type": "settlement",
+        "center": "[61.3433919,55.35233815]",
+        "size": 13,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 41,
+        "name": "Западный",
+        "type": "settlement",
+        "center": "[61.3027585,55.14758695]",
+        "size": 13,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 42,
+        "name": "Красное Поле",
+        "type": "settlement",
+        "center": "[61.2402342,55.248931]",
+        "size": 13,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 43,
+        "name": "ЖК Шишкин",
+        "type": "settlement",
+        "center": "[61.231487,55.187887]",
+        "size": 16,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 45,
+        "name": "ЖК Твоя Привилегия",
+        "type": "settlement",
+        "center": "[60.532598,56.765217]",
+        "size": 16,
+        "parentId": 11,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 46,
+        "name": "ЖК Искра",
+        "type": "settlement",
+        "center": "[61.422119,55.187018]",
+        "size": 19,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 47,
+        "name": "ЖК Симфония",
+        "type": "settlement",
+        "center": "[61.353829,55.111166]",
+        "size": 16,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 48,
+        "name": "ЖК Новиль",
+        "type": "settlement",
+        "center": "[61.227265,55.186952]",
+        "size": 15.5,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 49,
+        "name": "ЖК Клубный Дом Малевич",
+        "type": "settlement",
+        "center": "[61.434237,55.171015]",
+        "size": 19,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 50,
+        "name": "ЖК Эстетика",
+        "type": "settlement",
+        "center": "[61.24728,55.250895]",
+        "size": 16.5,
+        "parentId": 42,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 51,
+        "name": "ЖК Голос Кашириных",
+        "type": "settlement",
+        "center": "[61.339986,55.180537]",
+        "size": 16,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 52,
+        "name": "ЖК Голос.Меридиан",
+        "type": "settlement",
+        "center": "[61.431929,55.160355]",
+        "size": 17,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 53,
+        "name": "ЖК НИКС Про на Лесопарковой",
+        "type": "settlement",
+        "center": "[61.363387,55.148498]",
+        "size": 17,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 54,
+        "name": "ЖК Фэмили-парк",
+        "type": "settlement",
+        "center": "[61.292878,55.215411]",
+        "size": 16,
+        "parentId": 18,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 55,
+        "name": "жилой район Академ Риверсайд",
+        "type": "settlement",
+        "center": "[61.322595,55.174465]",
+        "size": 15,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 56,
+        "name": "ЖК Лесопарковый",
+        "type": "settlement",
+        "center": "[61.367169,55.155494]",
+        "size": 17,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 57,
+        "name": "ЖК Парковый Премиум",
+        "type": "settlement",
+        "center": "[61.235485,55.18376]",
+        "size": 16,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 58,
+        "name": "микрорайон Притяжение",
+        "type": "settlement",
+        "center": "[61.235611,55.091726]",
+        "size": 15,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 59,
+        "name": "ЖК Никс Сити на Университетской Набережной",
+        "type": "settlement",
+        "center": "[61.307656,55.168275]",
+        "size": 18,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 60,
+        "name": "ЖК Никс Лайн на Блюхера",
+        "type": "settlement",
+        "center": "[61.349391,55.103683]",
+        "size": 16.5,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 61,
+        "name": "ЖК Голос Эль-Таун",
+        "type": "settlement",
+        "center": "[61.190003,55.208363]",
+        "size": 16,
+        "parentId": 61,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 62,
+        "name": "ЖК Краснопольский",
+        "type": "settlement",
+        "center": "[61.310413,55.209236]",
+        "size": 17,
+        "parentId": 18,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 63,
+        "name": "ЖК Крона Парк",
+        "type": "settlement",
+        "center": "[61.258769,55.311631]",
+        "size": 17.5,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 64,
+        "name": "ЖК Ньютон",
+        "type": "settlement",
+        "center": "[61.279502,55.170146]",
+        "size": 15,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 65,
+        "name": "ЖК 4 Ленина",
+        "type": "settlement",
+        "center": "[61.462327,55.160278]",
+        "size": 17,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 66,
+        "name": "ЖК Западный Луч",
+        "type": "settlement",
+        "center": "[61.377931,55.169946]",
+        "size": 16,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 67,
+        "name": "ЖК Манхэттен",
+        "type": "settlement",
+        "center": "[61.365669,55.172805]",
+        "size": 16,
+        "parentId": 14,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 68,
+        "name": "ЖК Аккорд",
+        "type": "settlement",
+        "center": "[61.445879,55.137744]",
+        "size": 19,
+        "parentId": 12,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 69,
+        "name": "пос. Чистые Пруды",
+        "type": "settlement",
+        "center": "[61.246633,55.016863]",
+        "size": 17,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 70,
+        "name": "ЖК Прудный",
+        "type": "settlement",
+        "center": "[61.223277,55.231226]",
+        "size": 18,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 71,
+        "name": "ЖК Ленинские Высотки",
+        "type": "settlement",
+        "center": "[61.450443,55.131851]",
+        "size": 18,
+        "parentId": 12,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 72,
+        "name": "ЖК Кристалл",
+        "type": "settlement",
+        "center": "[61.413073,55.147628]",
+        "size": 19,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 73,
+        "name": "ЖК Кировский",
+        "type": "settlement",
+        "center": "[61.403632,55.174141]",
+        "size": 17,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 74,
+        "name": "ЖК Оранж",
+        "type": "settlement",
+        "center": "[61.380868,55.144233]",
+        "size": 19,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 75,
+        "name": "ЖК Флагман",
+        "type": "settlement",
+        "center": "[61.304458,55.174609]",
+        "size": 18,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 76,
+        "name": "микрорайон Кленовый",
+        "type": "settlement",
+        "center": "[61.253209,55.237992]",
+        "size": 17,
+        "parentId": 7,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 78,
+        "name": "ЖК Три Кита",
+        "type": "settlement",
+        "center": "[61.369783,55.131676]",
+        "size": 18,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 79,
+        "name": "ЖК Леонардо",
+        "type": "settlement",
+        "center": "[61.397775,55.15195]",
+        "size": 19,
+        "parentId": 13,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 80,
+        "name": "ЖК Апельсин",
+        "type": "settlement",
+        "center": "[60.596639,56.800286]",
+        "size": 18,
+        "parentId": 11,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 81,
+        "name": "ЖК Белые Паруса",
+        "type": "settlement",
+        "center": "[61.348646,55.179498]",
+        "size": 19,
+        "parentId": 15,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 82,
+        "name": "ЖК На Зальцмана",
+        "type": "settlement",
+        "center": "[61.535549,55.170306]",
+        "size": 19,
+        "parentId": 16,
+        "parentType": null,
+        "reg_exp": "[]"
+    },
+    {
+        "id": 83,
+        "name": "ЖК Подсолнухи",
+        "type": "settlement",
+        "center": "[61.29887,55.176794]",
+        "size": 15,
+        "parentId": 15,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 85,
+        "name": "ЖК Хорошо Живу",
+        "type": "settlement",
+        "center": "[61.44632,55.116562]",
+        "size": 17,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 86,
+        "name": "ЖК Пара",
+        "type": "settlement",
+        "center": "[61.301556,55.20974]",
+        "size": 16.5,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 87,
+        "name": "ЖК Все Свои",
+        "type": "settlement",
+        "center": "[61.399454,55.266179]",
+        "size": 17,
+        "parentId": 17,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 88,
+        "name": "ЖК Финский Дом",
+        "type": "settlement",
+        "center": "[61.451835,55.115712]",
+        "size": 19,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 89,
+        "name": "ЖК Акварель",
+        "type": "settlement",
+        "center": "[61.169989,55.188123]",
+        "size": 18.5,
+        "parentId": 7,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 90,
+        "name": "ЖК Сокол",
+        "type": "settlement",
+        "center": "[61.320259,55.180326]",
+        "size": 18,
+        "parentId": 15,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 91,
+        "name": "ЖК Престиж",
+        "type": "settlement",
+        "center": "[61.418705,55.157346]",
+        "size": 18,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 92,
+        "name": "ЖК Милдом",
+        "type": "settlement",
+        "center": "[61.45497,55.135876]",
+        "size": 18,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 93,
+        "name": "ЖКс Вертикаль",
+        "type": "settlement",
+        "center": "[61.416343,55.169169]",
+        "size": 19,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 94,
+        "name": "ЖК Смолинский",
+        "type": "settlement",
+        "center": "[61.42794,55.115244]",
+        "size": 11,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 95,
+        "name": "ЖК Парк Пушкинский",
+        "type": "settlement",
+        "center": "[61.402158,55.152624]",
+        "size": 18.5,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 96,
+        "name": "ЖК Король Плаза",
+        "type": "settlement",
+        "center": "[61.308455,55.195066]",
+        "size": 17.5,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 97,
+        "name": "ЖК Гагарин Резиденс",
+        "type": "settlement",
+        "center": "[61.361617,55.150422]",
+        "size": 16.5,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 98,
+        "name": "ЖК Восход 2",
+        "type": "settlement",
+        "center": "[61.520305,55.176234]",
+        "size": 19,
+        "parentId": 16,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 99,
+        "name": "ЖК Башня Свободы",
+        "type": "settlement",
+        "center": "[61.411734,55.167375]",
+        "size": 17.5,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 100,
+        "name": "ЖР Тополиная Аллея",
+        "type": "settlement",
+        "center": "[61.294037,55.163569]",
+        "size": 15.5,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 102,
+        "name": "ЖК Александровский",
+        "type": "settlement",
+        "center": "[61.285252,55.194188]",
+        "size": 16,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 103,
+        "name": "микрорайон Яблочный",
+        "type": "settlement",
+        "center": "[61.546293,55.171478]",
+        "size": 15.5,
+        "parentId": 16,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 104,
+        "name": "микрорайон Белый Хутор",
+        "type": "settlement",
+        "center": "[61.251798,55.103719]",
+        "size": 14.5,
+        "parentId": 7,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 105,
+        "name": "ЖК Двор На Дзержинского",
+        "type": "settlement",
+        "center": "[61.444586,55.129859]",
+        "size": 18.5,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 106,
+        "name": "ЖК Вцентре 74",
+        "type": "settlement",
+        "center": "[61.376907,55.148796]",
+        "size": 19,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 107,
+        "name": "ЖК Плодушка",
+        "type": "settlement",
+        "center": "[61.458923,55.124861]",
+        "size": 17,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 108,
+        "name": "ЖК ДомА",
+        "type": "settlement",
+        "center": "[\"61.392749\",\"55.138462\"]",
+        "size": 18,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 109,
+        "name": "ЖР Парковый",
+        "type": "settlement",
+        "center": "[61.287057,55.209832]",
+        "size": 14,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 110,
+        "name": "52-й микрорайон",
+        "type": "settlement",
+        "center": "[61.280526,55.208713]",
+        "size": 16,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 111,
+        "name": "ЖК Ивушки",
+        "type": "settlement",
+        "center": "[61.233167,55.233408]",
+        "size": 17,
+        "parentId": 7,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 112,
+        "name": "ЖК Заря",
+        "type": "settlement",
+        "center": "[61.525057,55.173473]",
+        "size": 18,
+        "parentId": 34,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 113,
+        "name": "ЖК Дом на Энтузиастов",
+        "type": "settlement",
+        "center": "[61.3752,55.150113]",
+        "size": 18.5,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 114,
+        "name": "микрорайон Славино",
+        "type": "settlement",
+        "center": "[61.324023,55.283072]",
+        "size": 15.5,
+        "parentId": 7,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 115,
+        "name": "ЖК Новое Поколение",
+        "type": "settlement",
+        "center": "[61.291701,55.211117]",
+        "size": 15,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 116,
+        "name": "ЖК Горизонт",
+        "type": "settlement",
+        "center": "[61.262677,55.176193]",
+        "size": 17,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 117,
+        "name": "ЖК Восход",
+        "type": "settlement",
+        "center": "[61.525308,55.172424]",
+        "size": 18,
+        "parentId": 34,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 118,
+        "name": "ЖК Дом на Бейвеля 51",
+        "type": "settlement",
+        "center": "[61.282575,55.211132]",
+        "size": 18,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 119,
+        "name": "ЖК Дом на Бейвеля 112",
+        "type": "settlement",
+        "center": "[61.292878,55.218055]",
+        "size": 18.5,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 120,
+        "name": "ЖК Самоцвет",
+        "type": "settlement",
+        "center": "[61.306084,55.159172]",
+        "size": 16,
+        "parentId": 14,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 121,
+        "name": "ЖК Алмаз",
+        "type": "settlement",
+        "center": "[61.299831,55.207998]",
+        "size": 18.5,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 122,
+        "name": "ЖК Спортивный",
+        "type": "settlement",
+        "center": "[61.329188,55.173514]",
+        "size": 17,
+        "parentId": 55,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 124,
+        "name": "ЖК Новоград",
+        "type": "settlement",
+        "center": "[61.384462,55.146574]",
+        "size": 18,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 125,
+        "name": "ЖК Ярославский",
+        "type": "settlement",
+        "center": "[61.351269,55.113318]",
+        "size": 16.5,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 126,
+        "name": "ЖК Островский",
+        "type": "settlement",
+        "center": "[61.38129,55.189583]",
+        "size": 18,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 127,
+        "name": "ЖК Территория",
+        "type": "settlement",
+        "center": "[61.403623,55.146198]",
+        "size": 16.5,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 128,
+        "name": "ЖК Вместе",
+        "type": "settlement",
+        "center": "[61.36804,55.111815]",
+        "size": 16,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 129,
+        "name": "ЖК Дом на Трубников",
+        "type": "settlement",
+        "center": "[61.452653,55.139211]",
+        "size": 18,
+        "parentId": 12,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 130,
+        "name": "ЖК Братский",
+        "type": "settlement",
+        "center": "[61.370547,55.129736]",
+        "size": 18.5,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 131,
+        "name": "ЖК Парус",
+        "type": "settlement",
+        "center": "[61.390813,55.148354]",
+        "size": 18,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 132,
+        "name": "ЖК ЭвоПарк",
+        "type": "settlement",
+        "center": "[61.404386,55.148657]",
+        "size": 17,
+        "parentId": 13,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 133,
+        "name": "ЖК Город Эль-Таун",
+        "type": "settlement",
+        "center": "[61.184011,55.203164]",
+        "size": 14.5,
+        "parentId": 7,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 134,
+        "name": "ЖК Просторы",
+        "type": "settlement",
+        "center": "[60.650996,56.791867]",
+        "size": 17,
+        "parentId": 11,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 135,
+        "name": "ЖК Олимп",
+        "type": "settlement",
+        "center": "[60.698068,56.825015]",
+        "size": 18,
+        "parentId": 11,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 136,
+        "name": "ЖК Ривьера",
+        "type": "settlement",
+        "center": "[60.607976,56.829069]",
+        "size": 18,
+        "parentId": 11,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 137,
+        "name": "ЖК Молодёжный",
+        "type": "settlement",
+        "center": "[60.685375,56.838711]",
+        "size": 15,
+        "parentId": 11,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 138,
+        "name": "ЖК Яркая Жизнь",
+        "type": "settlement",
+        "center": "[61.304835,55.213603]",
+        "size": 18,
+        "parentId": 109,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 139,
+        "name": "ЖК Бриз",
+        "type": "settlement",
+        "center": "[61.409498,55.181112]",
+        "size": 17.5,
+        "parentId": 15,
+        "parentType": "",
+        "reg_exp": "[]"
+    },
+    {
+        "id": 140,
+        "name": "ЖК Крылья",
+        "type": "settlement",
+        "center": "[61.278227,55.1847]",
+        "size": 18.5,
+        "parentId": 18,
+        "parentType": "",
+        "reg_exp": "[]"
+    }
+]

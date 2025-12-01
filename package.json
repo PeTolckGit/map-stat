@@ -1,0 +1,31 @@
+{
+  "name": "map-stat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "nodemon api-server/index.js",
+    "build": "nuxt build",
+    "dev": "npm run api & nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.0",
+    "@turf/boolean-contains": "^7.1.0",
+    "@turf/turf": "^7.1.0",
+    "@vueuse/core": "^12.8.2",
+    "izitoast": "^1.4.0",
+    "nodemon": "^3.1.9",
+    "nuxt": "^3.11.1",
+    "nuxt-toast": "^1.1.4",
+    "pinia": "^3.0.2",
+    "turf": "^3.0.14",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "vue-yandex-maps": "^2.1.0",
+    "vuetify": "^3.7.14",
+    "vuetify-nuxt-module": "^0.13.5",
+    "ymaps": "^0.2.1"
+  }
+}
